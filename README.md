@@ -6,8 +6,8 @@
 
 ## How to use
 
-1. Download `volumectl.exe` from the release or from the zip file.
-2. Run `volumectl.exe`.
+1. Download `Fimix.exe` from the release or from the zip file.
+2. Run `Fimix.exe`.
 3. On first start, pick your language and, if you want, tick **Open at startup**.
 4. Scan the QR code with your phone or tablet camera.
 5. The browser opens the Fimix mixer. Move the sliders to set the volume.
